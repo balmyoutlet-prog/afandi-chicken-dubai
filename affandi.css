@@ -204,3 +204,9 @@ body{padding-bottom:78px}
 #afandiPublicFooter .studio-credit-brand{font-weight:800;text-decoration:underline;text-underline-offset:3px}
 #afandiPublicFooter .studio-credit-instagram{opacity:.88;text-decoration:underline;text-underline-offset:3px}
 #afandiPublicFooter .studio-credit-brand:hover,#afandiPublicFooter .studio-credit-instagram:hover{opacity:1}
+
+/* Policy & information links (bank requirement): About, Contact, Terms, Privacy, Refund, Shipping */
+html[lang="en"] [data-l="ar"],html[lang="ar"] [data-l="en"]{display:none!important}
+#afandiPublicFooter .policy-links{flex:1 1 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.18)}
+#afandiPublicFooter .policy-links a{font-weight:700;font-size:13px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.45)}
+#afandiPublicFooter .policy-links a:hover{text-decoration-color:#fff}
