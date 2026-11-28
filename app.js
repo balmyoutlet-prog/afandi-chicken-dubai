@@ -8,6 +8,8 @@ en:{branches:'Five branches',cart:'Cart',heroKicker:'NEW • FISH FILLET',heroTi
 };
 I18N.ar.add='اطلب';
 I18N.en.add='Order';
+Object.assign(I18N.ar,{aboutUs:'من نحن',contactUs:'اتصل بنا',termsLink:'الشروط والأحكام',privacyLink:'سياسة الخصوصية',refundLink:'سياسة الاسترداد',shippingLink:'سياسة الشحن والتوصيل'});
+Object.assign(I18N.en,{aboutUs:'About Us',contactUs:'Contact Us',termsLink:'Terms & Conditions',privacyLink:'Privacy Policy',refundLink:'Refund Policy',shippingLink:'Shipping Policy'});
 const branches=[
 {id:'dubai',ar:'دبي - الجداف',en:'Dubai - Al Jaddaf',openingSoon:true,phone:'971528666619',display:'052 866 6619',map:'https://maps.app.goo.gl/TgLsfQvtVpJHdTkt8?g_st=ic',image:'./assets/22888E61-CD79-4A88-8331-C645F2A51D19.webp'},
 {id:'majaz',ar:'الشارقة - المجاز',en:'Sharjah - Al Majaz',phone:'971555570560',display:'055 557 0560',map:'https://maps.app.goo.gl/uVXgZeUQVsB3db3t8?g_st=ic',image:'./assets/9365F25D-E46B-4D15-B960-13B8687FF442.webp'},

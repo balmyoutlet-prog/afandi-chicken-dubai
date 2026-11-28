@@ -1,0 +1,64 @@
+/* Shared styles for the About / Contact / policy pages. Same tokens as affandi.css. */
+:root{--red:#d50012;--red-dark:#b40012;--ink:#121212;--muted:#5f5f5f;--line:#e9e6e2;--soft:#f6f3ef;--yellow:#ffc82e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:#fff;font-family:"Cairo",system-ui,sans-serif;line-height:1.75}
+a{color:var(--red)}
+html[lang=ar] [data-lang=en],html[lang=en] [data-lang=ar]{display:none!important}
+
+.site-header{position:sticky;top:0;z-index:30;min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px clamp(16px,5vw,72px);background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}
+.brand{display:flex;align-items:center;direction:ltr}
+.brand img{width:68px;height:50px;object-fit:cover;border-radius:11px}
+.header-actions{display:flex;align-items:center;gap:8px}
+.language-switch{width:44px;height:44px;border:0;border-radius:999px;background:var(--ink);color:#fff;font:600 14px "Oswald","Cairo";cursor:pointer}
+.order-link{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--red);color:#fff;font-weight:800;text-decoration:none}
+
+.info-tabs{position:sticky;top:72px;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:12px clamp(16px,5vw,72px);background:var(--soft);border-bottom:1px solid var(--line);scrollbar-width:none}
+.info-tabs::-webkit-scrollbar{display:none}
+.info-tabs a{flex:0 0 auto;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.info-tabs a:hover{border-color:var(--red);color:var(--red)}
+.info-tabs a[aria-current=page]{background:var(--red);border-color:var(--red);color:#fff}
+
+.info-hero{padding:44px 16px 28px;text-align:center;background:linear-gradient(180deg,#fff,var(--soft))}
+.micro{display:inline-block;color:var(--red);font:700 13px "Oswald","Cairo";letter-spacing:.14em}
+.info-hero h1{margin:8px 0 6px;font-size:clamp(30px,5vw,48px);line-height:1.15;letter-spacing:-.02em}
+.info-hero .updated{margin:0;color:var(--muted);font-size:14px}
+
+.info-body{max-width:820px;margin:0 auto;padding:28px 16px 56px}
+.info-body h2{margin:34px 0 8px;font-size:21px;line-height:1.35}
+.info-body h2:first-child{margin-top:0}
+.info-body p,.info-body li{color:#2b2b2b;font-size:16px}
+.info-body ul{padding-inline-start:22px}
+.info-body li{margin:4px 0}
+.info-body .lead{font-size:18px;color:var(--ink)}
+.note{margin:22px 0;padding:14px 16px;border-inline-start:4px solid var(--red);background:var(--soft);border-radius:10px}
+.fee-table{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:15px}
+.fee-table th,.fee-table td{padding:10px 12px;border:1px solid var(--line);text-align:start}
+.fee-table th{background:var(--soft)}
+
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:16px 0 8px}
+.contact-card{padding:18px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.contact-card h3{margin:0 0 6px;font-size:17px}
+.contact-card p{margin:2px 0;font-size:15px}
+.contact-card .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.contact-card .links a{padding:6px 12px;border-radius:999px;background:var(--soft);color:var(--ink);font-size:14px;font-weight:700;text-decoration:none}
+.contact-card .links a:hover{background:var(--red);color:#fff}
+.soon{display:inline-block;padding:2px 10px;border-radius:999px;background:var(--yellow);font-size:12px;font-weight:800}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0}
+.values div{padding:16px;border-radius:14px;background:var(--soft)}
+.values b{display:block;margin-bottom:2px}
+
+.site-footer{padding:26px 16px;text-align:center;background:var(--red-dark);color:#fff}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:0 0 14px;padding:0;list-style:none}
+.footer-links a,.site-footer a{color:#fff;font-weight:700;text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.footer-contact{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:14px}
+.footer-copy{margin:12px 0 0;font-size:12px;opacity:.85}
+
+@media(max-width:560px){
+  .site-header{min-height:62px;padding:7px 14px}
+  .brand img{width:56px;height:42px}
+  .info-tabs{top:62px;padding:10px 14px}
+  .order-link{padding:0 14px;font-size:14px}
+  .info-hero{padding:32px 16px 22px}
+}
