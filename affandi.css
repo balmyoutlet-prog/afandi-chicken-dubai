@@ -204,3 +204,4 @@ body{padding-bottom:78px}
 #afandiPublicFooter .studio-credit-brand{font-weight:800;text-decoration:underline;text-underline-offset:3px}
 #afandiPublicFooter .studio-credit-instagram{opacity:.88;text-decoration:underline;text-underline-offset:3px}
 #afandiPublicFooter .studio-credit-brand:hover,#afandiPublicFooter .studio-credit-instagram:hover{opacity:1}
+.site-info-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:18px 16px;background:var(--soft);border-top:1px solid var(--line)}.site-info-links a{padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}.site-info-links a:hover{border-color:var(--red);color:var(--red)}
